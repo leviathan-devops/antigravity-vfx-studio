@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-05",
+  "title": "Coupled Surface-Normal & Specular Light Roll Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 5,
+  "equation": "I_spec_delta = k_s * max(0, dot(N_warped(x,y,t), H_light))^alpha_shininess - I_spec_base; N_warped = normalize(N_0 + grad(u_z))",
+  "symptom_order_1": "2D rubber-sheet / Liquify look where skin or satin shifts position while specular highlights and surface contour shadows remain painted onto the surface like a stretched photograph.",
+  "root_cause_order_2": "Executing 2D pixel coordinate warps (grid_sample / PuppetWarp) without coupling surface-normal tilt delta (from DSINE normals + warp gradient) into subtle linear-light specular/shadow roll (+/- 4-6%).",
+  "cascade_order_3": "Viewers immediately detect '2D sticker wobble' instead of 3D volumetric inertia, even when ODE phase lag (tau_lag in 45-180 ms) is physically exact.",
+  "fta_veto_predicate": "if max(|u_warp|) > 2.0 px and coupled_specular_roll_enabled == False: score = -Infinity (VFX_AX_05_FLAT_WARP_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-06"],
+    "DEPENDS_ON": ["VFX-AX-01", "VFX-AX-04"],
+    "MITIGATED_BY": ["vfx_studio.kernels.fused_warp_specular_grain", "AGVFX-WARP-02"]
+  }
+}

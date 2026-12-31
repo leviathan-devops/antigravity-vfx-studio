@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-07",
+  "title": "Temporal Optical-Flow Coherence & Zero-Flicker Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 7,
+  "equation": "F_fwd(x) + F_bwd(x + F_fwd(x)) <= tau_occ; d/dt(E_roi(t)) smooth with 0 single-frame luma/mask pops",
+  "symptom_order_1": "Boiling/shimmering mask edges, ghost double-limbs during fast motion, or 1-frame brightness flashes across 60fps playback.",
+  "root_cause_order_2": "Evaluating per-frame masks, color-match gains, or neural inpaints independently frame-by-frame without forward-backward occlusion clamping and temporal smoothing across sliding windows.",
+  "cascade_order_3": "A mask that looks 100% invisible on a frozen still PNG explodes into distracting buzzing noise at 60 FPS.",
+  "fta_veto_predicate": "if max_temporal_luma_jump > 12.0 or fwd_bwd_occlusion_unclamped == True: score = -Infinity (VFX_AX_07_TEMPORAL_FLICKER_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-10"],
+    "DEPENDS_ON": ["VFX-AX-03", "VFX-AX-04"],
+    "MITIGATED_BY": ["vfx_studio.fta_gate.check_temporal_flicker"]
+  }
+}

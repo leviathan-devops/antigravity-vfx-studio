@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-09",
+  "title": "VRAM Phase-Leasing & Immutable Phase-Commit Barrier Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 9,
+  "equation": "sum(VRAM_phase_models) <= 10240 MiB (on 12.45 GB RTX 4080); post_flush_VRAM <= 256 MiB; Commit_A0 immutable on disk",
+  "symptom_order_1": "CUDA Out-Of-Memory crashes mid-render, GPU thrashing into PCIe shared system memory (10x slowdown), or wasting minutes re-running SAM2/Depth/Flow on every minor Phase-1 tweak.",
+  "root_cause_order_2": "Loading all specialist vision/audio models simultaneously into a 12 GB VRAM pool instead of leasing VRAM per sequential phase with explicit teardown barriers and durable SQLite WAL WorkLedger commits.",
+  "cascade_order_3": "Drivers silently spill tensors to system RAM over PCIe, destroying latency by 10-30x, or crash halfway through 600 frames with zero crash-resumability.",
+  "fta_veto_predicate": "if vram_peak_mb > 10240 or vram_post_flush_mb > 256: score = -Infinity (VRAM_LEASE_EXCEEDED / VRAM_FLUSH_LEAK)",
+  "edges": {
+    "CAUSES": [],
+    "DEPENDS_ON": [],
+    "MITIGATED_BY": ["vfx_studio.vram_lease.VramPhaseLease", "vfx_studio.ledger.WorkLedger"]
+  }
+}

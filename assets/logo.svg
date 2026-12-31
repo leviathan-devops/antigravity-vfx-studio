@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="clapperClip">
+      <path d="M26 44 L36 28 L92 28 L102 44 Z"/>
+    </clipPath>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="url(#bg)" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M26 44 L36 28 L92 28 L102 44 Z" fill="url(#accent)"/>
+  <g clip-path="url(#clapperClip)">
+    <line x1="47" y1="26" x2="39" y2="46" stroke="#0F172A" stroke-width="4.5"/>
+    <line x1="67" y1="26" x2="59" y2="46" stroke="#0F172A" stroke-width="4.5"/>
+    <line x1="87" y1="26" x2="79" y2="46" stroke="#0F172A" stroke-width="4.5"/>
+  </g>
+  <path d="M26 44 L36 28 L92 28 L102 44 Z" fill="none" stroke="#F8FAFC" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M26 44 L102 44 L102 92 C102 96 99 99 95 99 L33 99 C29 99 26 96 26 92 Z" fill="none" stroke="#F8FAFC" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="56,58 56,86 80,72" fill="url(#accent)"/>
+</svg>

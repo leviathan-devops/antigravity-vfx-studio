@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-01",
+  "title": "Linear-Light Compositing & Gamma Photometry Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 1,
+  "equation": "C_out_lin = alpha * C_fg_lin + (1 - alpha) * C_bg_lin; C_lin = EOTF_BT709(C_encoded); C_enc = OETF_BT709(C_out_lin)",
+  "symptom_order_1": "Dark muddy seam rings around blurred masks, glowing hair halos, crushed shadows when compositing light/specular layers.",
+  "root_cause_order_2": "Applying spatial blurs, alpha over-blends, specular lighting additions, or optical-flow warps directly on gamma-encoded sRGB/BT.709 uint8 pixels (where 0.5 encoded = 0.214 physical light, NOT 0.500).",
+  "cascade_order_3": "Darkened gamma seam forces downstream LAB color matchers to over-brighten boundary patches, creating a glowing plastic ring that fails Quantum Gate edge-continuity and MTF checks.",
+  "fta_veto_predicate": "if ops_in_srgb_uint8 == True and spatial_blend_or_light == True: score = -Infinity (VFX_AX_01_SRGB_BLEND_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-03", "VFX-AX-06"],
+    "DEPENDS_ON": ["VFX-AX-02"],
+    "MITIGATED_BY": ["vfx_studio.kernels.linear_light_pipeline"]
+  }
+}

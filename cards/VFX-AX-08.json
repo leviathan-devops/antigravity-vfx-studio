@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-08",
+  "title": "Audio-Visual Transient Sync & Continuous Room-Tone Bed Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 8,
+  "equation": "|t_audio_transient - t_viseme_peak| <= 25 ms; LUFS in [-18, -14], TruePeak <= -1.0 dBTP; 0 digital-silence drop-outs",
+  "symptom_order_1": "Dead-vacuum silence between words, audible click/pop at video splice boundaries, or lip/laugh audio drifting >40 ms from visual jaw/chest impulse.",
+  "root_cause_order_2": "Hard-cutting audio alongside video frames without Demucs stem separation, 30-80 ms equal-power crossfades, and a continuous ambient room-tone bed underneath dialogue.",
+  "cascade_order_3": "Human auditory perception detects a 10 ms ambient-floor drop or 45 ms lip-sync drift faster than a visual pixel flaw, instantly breaking perceived camera authenticity.",
+  "fta_veto_predicate": "if audio_clicks > 0 or true_peak_dbtp > -1.0 or av_drift_ms > 25.0: score = -Infinity (VFX_AX_08_AUDIO_SEAM_VETO)",
+  "edges": {
+    "CAUSES": [],
+    "DEPENDS_ON": ["VFX-AX-10"],
+    "MITIGATED_BY": ["vfx_studio.pipeline.audio_stem_master"]
+  }
+}

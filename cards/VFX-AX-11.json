@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-11",
+  "title": "GPU Continuum Physics & Zero-Copy Tensor Simulation Law (Warp / PyTorch / Triton)",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 11,
+  "equation": "M*u_ddot + C*u_dot + K*u = F_ext(t) solved via RK4/XPBD on GPU; zero host-CPU per-pixel Python loops; zero-copy torch<->warp/triton buffers",
+  "symptom_order_1": "CPU Python physics loops stalling at 0.5-2 FPS, PCIe copy bottlenecks bouncing frames GPU->CPU->GPU every step, or rigid uniform translation instead of organic spatial phase-lag.",
+  "root_cause_order_2": "Writing per-pixel or per-node spring/cloth/fluid loops in scalar Python/NumPy on CPU instead of fused @torch.compile / @triton.jit / NVIDIA Warp GPU kernels.",
+  "cascade_order_3": "Slow iteration kills creative tuning loops and forces agents to drop spatial resolution or temporal sub-stepping (breaking RK4 numerical stability).",
+  "fta_veto_predicate": "if python_per_pixel_loop_detected == True or pcie_roundtrips_per_frame > 2: score = -Infinity (VFX_AX_11_CPU_PHYSICS_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-05", "VFX-AX-09"],
+    "DEPENDS_ON": ["VFX-AX-01"],
+    "MITIGATED_BY": ["vfx_studio.kernels.fused_warp_specular_grain", "vfx_studio.kernels.triton_linear_warp_kernel"]
+  }
+}

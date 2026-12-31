@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "antigravity-vfx-studio"
+version = "1.1.0"
+description = "Self-contained Antigravity AI Character, B-Roll Film Reel, Video Animation, and Hardware-First GPU 1080p60 VFX Post-Production Studio"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "torchvision>=0.17.0",
+    "numpy>=1.24.0,<2.5.0",
+    "opencv-python>=4.9.0",
+    "pillow>=10.0.0",
+    "scipy>=1.11.0",
+    "soundfile>=0.12.1",
+    "spandrel>=0.4.0",
+]
+
+[project.scripts]
+agvfx = "vfx_studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vfx_studio*"]

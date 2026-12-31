@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-04",
+  "title": "Foreground Occluder Z-Order Lock (Holdout Matte Law)",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 4,
+  "equation": "M_edit_safe = M_target * (1 - union(M_occluders)); Z(occluder) < Z(target) => warp(occluder) = 0",
+  "symptom_order_1": "Gold necklace pendants stretching like rubber, hair strands bending with chest motion, wine glass rims wobbling when torso moves, or fingers melting into clothing.",
+  "root_cause_order_2": "Applying a deformable-surface warp, cloth warp, or ProPainter inpaint field over a 2D ROI without subtracting foreground depth-closer occluder holdout mattes (hands, hair, jewelry, glasses).",
+  "cascade_order_3": "Human visual cortex instantly flags rigid-object distortion (bent jewelry/glass/fingers) as AI fakery within <150 ms, invalidating an otherwise photorealistic render.",
+  "fta_veto_predicate": "if max(|flow_warped - flow_orig| on M_occluders) > 0.25 px: score = -Infinity (VFX_AX_04_OCCLUDER_TEAR_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-07"],
+    "DEPENDS_ON": ["VFX-AX-03"],
+    "MITIGATED_BY": ["vfx_studio.kernels.holdout_mask_clamp"]
+  }
+}

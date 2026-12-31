@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-10",
+  "title": "Multi-Clip Compositional Splicing (Franken-Clip Surgery) Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 10,
+  "equation": "I_final_lin = sum_k W_k(x,y,t) * Relight_MTF_Match(Align_H(I_clip_k_lin)); sum_k W_k = 1; Z-sorted occluders clamped",
+  "symptom_order_1": "Visible floating head/arm seam, lighting temperature mismatch between donor and base clip, scale/camera-shake drift between spliced takes, or double-edges at overlap borders.",
+  "root_cause_order_2": "Cutting and pasting a region from Clip B onto Clip A without (1) CoTracker/homography spatial registration, (2) linear-light premultiplied soft alpha feathering, (3) local LAB + specular illumination transfer, (4) MTF/grain parity, and (5) foreground occluder Z-sorting.",
+  "cascade_order_3": "Donor clip drifts by 3-6 px over 2 seconds of handheld camera breathing and shifts skin warmth by 400K, making a multi-take Franken-clip look immediately fake.",
+  "fta_veto_predicate": "if splice_seam_luma_jump > 8.0 or splice_hf_mtf_ratio not in [0.78, 1.22] or align_residual_px > 2.0: score = -Infinity (VFX_AX_10_SPLICE_SEAM_VETO)",
+  "edges": {
+    "CAUSES": [],
+    "DEPENDS_ON": ["VFX-AX-01", "VFX-AX-02", "VFX-AX-03", "VFX-AX-04", "VFX-AX-06", "VFX-AX-07", "VFX-AX-08"],
+    "MITIGATED_BY": ["vfx_studio.kernels.multi_clip_linear_splice", "vfx_studio.pipeline.run_multi_clip_splice"]
+  }
+}

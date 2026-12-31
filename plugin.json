@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-vfx-studio",
+  "displayName": "Antigravity VFX Studio",
+  "version": "1.1.0",
+  "description": "Self-contained AI character canon, Git-DAG B-roll film reels, single-take video animation, MPSE/FTA gating, and hardware-first GPU 1080p60 camera-footage VFX post-production studio.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/leviathan-devops/antigravity-vfx-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leviathan-devops/antigravity-vfx-studio"
+  },
+  "suggestedPrompts": [
+    "Create a consistent avatar canon and 3 TikTok UGC ad variations for this product URL using the full 5-stage Antigravity VFX Studio pipeline",
+    "Polish these raw AI video clips into camera-footage 1080p60 masters with automated fidelity and audio QA receipts",
+    "Build and validate a Git-DAG B-roll keyframe reel with motion-bridge pairs before animating"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-06",
+  "title": "Degrain-Edit-Regrain & MTF Frequency Parity Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 6,
+  "equation": "I_high = I_lin - LowPass(I_lin); I_out = Edit(LowPass(I_lin)) + MTF_Match(I_high) + SensorGrain(sigma_ref)",
+  "symptom_order_1": "Waxy, smeared, 'plastic skin patch' or unnaturally crisp/soft box hovering over an edited ROI (inpainted strap, spliced face, or warped chest).",
+  "root_cause_order_2": "Bilinear grid_sample warping, neural inpainting (ProPainter/LaMa), or LivePortrait synthesis acts as a spatial low-pass filter that strips high-frequency camera sensor grain and skin-pore MTF.",
+  "cascade_order_3": "Human eyes detect a 15-25% drop in local high-frequency Laplacian variance immediately as a 'blurry sticker' even when color and brightness match perfectly.",
+  "fta_veto_predicate": "if abs(hf_laplacian_ratio(roi_out, roi_ref) - 1.0) > 0.22: score = -Infinity (VFX_AX_06_MTF_GRAIN_MISMATCH_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-10"],
+    "DEPENDS_ON": ["VFX-AX-01"],
+    "MITIGATED_BY": ["vfx_studio.kernels.frequency_sep_regrain"]
+  }
+}

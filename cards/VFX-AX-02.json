@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-02",
+  "title": "BT.709 Limited-Range (tv) Color Matrix & Luma Parity Lock",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 2,
+  "equation": "Y_tv = 16 + (219/255) * Y_full; matrix=bt709, primaries=bt709, trc=bt709, range=tv",
+  "symptom_order_1": "Washed-out milky blacks, crushed skin shadows, subtle green/magenta skin shift, or sudden brightness pop at splice cuts.",
+  "root_cause_order_2": "Mixing Full-Range PC RGB/YUV (0..255) with Limited-Range TV BT.709 (16..235) or omitting explicit -colorspace bt709 -color_range tv tags in FFmpeg NVENC/libx264 pipes.",
+  "cascade_order_3": "Video players assume BT.601 on untagged HD/1080p MP4s, shifting warm candlelight skin hues green/orange and breaking splice boundary luma parity across clips.",
+  "fta_veto_predicate": "if ffprobe.color_space != 'bt709' or ffprobe.color_range != 'tv': score = -Infinity (VFX_AX_02_RANGE_MATRIX_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-01", "VFX-AX-10"],
+    "DEPENDS_ON": [],
+    "MITIGATED_BY": ["vfx_studio.io_nvcodec.NvencWriter"]
+  }
+}

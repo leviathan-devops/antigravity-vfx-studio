@@ -1,0 +1,155 @@
+{
+  "ok": true,
+  "gate": "SYSTEM_ONE_MULTIMODAL_CROSS_AD_V2_AUDIT",
+  "model": "gemini-decision-2",
+  "backend": "gemini-decisions",
+  "board": "CROSS_AD_V2_SYSTEM_ONE_AUDIT_BOARD.jpg",
+  "questions_count": 10,
+  "scores": {
+    "DEFECT_IDENTITY_DRIFT": 0.0478,
+    "DEFECT_PRODUCT_SHOE_WRONG": 0.2248,
+    "DEFECT_PLASTIC_AI_LOOK": 0.0207,
+    "DEFECT_QVC_DIRECT_AD_STAGING": 0.0071,
+    "DEFECT_SCENE_CONTINUITY_BREAK": 0.074,
+    "PASS_IDENTITY_LOCKED": 0.9123,
+    "PASS_ORGANIC_UGC_VIBE": 0.7763,
+    "AD1_DEFECT_ARTIFACT": 0.1182,
+    "AD2_DEFECT_ARTIFACT": 0.1071,
+    "AD3_DEFECT_ARTIFACT": 0.1011
+  },
+  "vetoes": [],
+  "verdict": "ALLOW",
+  "latency_ms": 1524.81,
+  "answers": {
+    "DEFECT_IDENTITY_DRIFT": {
+      "type": "noul",
+      "noul": 0.0478,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.0478,
+        "false": 0.9522,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.9522
+    },
+    "DEFECT_PRODUCT_SHOE_WRONG": {
+      "type": "noul",
+      "noul": 0.2248,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.2248,
+        "false": 0.7752,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.7752
+    },
+    "DEFECT_PLASTIC_AI_LOOK": {
+      "type": "noul",
+      "noul": 0.0207,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.0207,
+        "false": 0.9793,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.9793
+    },
+    "DEFECT_QVC_DIRECT_AD_STAGING": {
+      "type": "noul",
+      "noul": 0.0071,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.0071,
+        "false": 0.9929,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.9929
+    },
+    "DEFECT_SCENE_CONTINUITY_BREAK": {
+      "type": "noul",
+      "noul": 0.074,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.074,
+        "false": 0.926,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.926
+    },
+    "PASS_IDENTITY_LOCKED": {
+      "type": "noul",
+      "noul": 0.9123,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.9123,
+        "false": 0.0877,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.9123
+    },
+    "PASS_ORGANIC_UGC_VIBE": {
+      "type": "noul",
+      "noul": 0.7763,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.7763,
+        "false": 0.2237,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.7763
+    },
+    "AD1_DEFECT_ARTIFACT": {
+      "type": "noul",
+      "noul": 0.1182,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.1182,
+        "false": 0.8818,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.8818
+    },
+    "AD2_DEFECT_ARTIFACT": {
+      "type": "noul",
+      "noul": 0.1071,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.1071,
+        "false": 0.8929,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.8929
+    },
+    "AD3_DEFECT_ARTIFACT": {
+      "type": "noul",
+      "noul": 0.1011,
+      "status": "OK",
+      "probabilities": {
+        "true": 0.1011,
+        "false": 0.8989,
+        "unknown": 0.0
+      },
+      "unknown_probability": 0.0,
+      "abstained": false,
+      "confidence": 0.8989
+    }
+  }
+}

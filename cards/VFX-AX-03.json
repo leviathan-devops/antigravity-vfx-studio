@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-03",
+  "title": "Premultiplied Soft Alpha & Hair-Matte Edge Integrity Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 3,
+  "equation": "C_premult = alpha * C_fg_lin; C_over = C_premult + (1 - alpha) * C_bg_lin; alpha in [0.0, 1.0]",
+  "symptom_order_1": "Paper-cutout sticker edges, black outlines around hair strands, or background color spill bleeding through semi-transparent silk/hair.",
+  "root_cause_order_2": "Using raw binary SAM 2 masks (0 or 1) without MatAnyone/ViTMatte fractional alpha refinement, OR filtering/warping straight RGB and alpha independently instead of premultiplied linear channels.",
+  "cascade_order_3": "Warping straight RGB mixes black background pixels (RGB=0) into edge texels before compositing, permanently baking a dark outline that cannot be removed by color grading.",
+  "fta_veto_predicate": "if mask_is_binary_on_hair_or_silk or unpremult_warp == True: score = -Infinity (VFX_AX_03_ALPHA_HALO_VETO)",
+  "edges": {
+    "CAUSES": ["VFX-AX-10"],
+    "DEPENDS_ON": ["VFX-AX-01"],
+    "MITIGATED_BY": ["vfx_studio.kernels.premult_over_linear"]
+  }
+}

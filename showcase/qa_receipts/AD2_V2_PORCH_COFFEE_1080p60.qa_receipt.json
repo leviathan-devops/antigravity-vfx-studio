@@ -1,0 +1,75 @@
+{
+  "output": "AD2_V2_PORCH_COFFEE_1080p60.mp4",
+  "bytes": 23268787,
+  "verdict": "ALLOW",
+  "fidelity_gate": {
+    "gate": "V_FIDELITY_UNIVERSAL",
+    "video": "showcase/final_ads_1080p60/AD2_V2_PORCH_COFFEE_1080p60.mp4",
+    "verdict": "ALLOW",
+    "vetoes": [],
+    "metrics": {
+      "meta": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60.0,
+        "r_frame_rate": "60/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_range": "tv",
+        "duration_s": 19.817
+      },
+      "windows": [
+        {
+          "start_s": 0.6,
+          "strobe_p90": 0.0513,
+          "face_t2_p99_med": 2.1,
+          "face_boil_ratio_med": 0.21,
+          "dup_pct": 0.0
+        },
+        {
+          "start_s": 8.32,
+          "strobe_p90": 0.0777,
+          "face_t2_p99_med": 16.18,
+          "face_boil_ratio_med": 0.636,
+          "dup_pct": 0.0
+        },
+        {
+          "start_s": 18.62,
+          "strobe_p90": 0.0376,
+          "face_t2_p99_med": 9.78,
+          "face_boil_ratio_med": 0.444,
+          "dup_pct": 0.0
+        }
+      ],
+      "max_strobe_p90": 0.0777,
+      "max_face_t2_p99": 16.18,
+      "max_face_boil_ratio": 0.636,
+      "max_dup_pct": 0.0,
+      "face_256_lap_p05": 332.88,
+      "hf_ring_ratio": 0.4682,
+      "clip_lo_pct": 0.37
+    }
+  },
+  "audio_gate": {
+    "gate": "V_AUDIO_UNIVERSAL",
+    "video": "showcase/final_ads_1080p60/AD2_V2_PORCH_COFFEE_1080p60.mp4",
+    "verdict": "ALLOW",
+    "vetoes": [],
+    "metrics": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "audio_duration_s": 19.861,
+      "video_duration_s": 19.817,
+      "av_drift_ms": 44.7,
+      "rms_db": -19.52,
+      "true_peak_db": -1.47,
+      "crest_db": 18.05,
+      "clip_pct": 0.0,
+      "active_speech_pct": 99.2,
+      "snr_est_db": 23.62,
+      "hiss_to_speech_db": -14.77
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "VFX-AX-12",
+  "title": "Hardware NVDEC/NVENC Mandatory I/O & Geometric Edit Envelope Law",
+  "domain": "VFX_Post_Production_Core",
+  "weight": "W5",
+  "killer_rank": 12,
+  "equation": "Decode = ffmpeg(-hwaccel cuda) [NVDEC]; Encode = h264_nvenc(bt709/tv, 1080p60); ROI_inpaint <= 0.20 * Area; Head_delta <= 20 deg",
+  "symptom_order_1": "95C laptop CPU thermal throttling during video decode/encode, cv2.VideoCapture bottlenecking GPU kernels, or asking post-production inpainting to hallucinate wholly unseen anatomy/angles.",
+  "root_cause_order_2": "Using default CPU ffmpeg (libx264) and pip cv2.VideoCapture instead of dedicated RTX 4080 NVDEC/NVENC silicon, OR violating geometric pixel-edit boundaries (post-production edits existing pixels; raw generation creates unseen pixels).",
+  "cascade_order_3": "CPU bottlenecks starve GPU Tensor Cores while agents waste compute trying to ProPainter-hallucinate >40% missing anatomy instead of generating a cleaner raw take or multi-clip donor.",
+  "fta_veto_predicate": "if bare_libx264_or_cpu_decode_without_opt_in == True: score = -Infinity (GPU_MEDIA_CPU_FALLBACK)",
+  "edges": {
+    "CAUSES": ["VFX-AX-02", "VFX-AX-09"],
+    "DEPENDS_ON": ["VFX-AX-02"],
+    "MITIGATED_BY": ["vfx_studio.io_nvcodec", "scripts/vfx-gpu-firewall.sh"]
+  }
+}
