@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "antigravity-vfx-studio"
-version = "1.1.0"
+version = "1.2.0"
 description = "Self-contained Antigravity AI Character, B-Roll Film Reel, Video Animation, and Hardware-First GPU 1080p60 VFX Post-Production Studio"
 readme = "README.md"
 requires-python = ">=3.10"

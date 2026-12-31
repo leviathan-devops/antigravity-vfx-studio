@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Human-in-the-loop Recursive Self-Improvement (RSI) ledger for marketing angles, indirect UGC templates, and studio skill upgrades.",
+  "seeded_reference_example": {
+    "round": 0,
+    "campaign": "Musabela Ortho Pro Plus Showcase (V1 -> V2 Breakthrough)",
+    "hypothesis": "Replacing identical-sweater direct-pitch ads (QVC shoe-holding, 'stop scrolling', 'tap below') with 3 distinct lived-in everyday creator settings, unique outfits, peer storytelling, and natural on-foot reveals will feel like genuine organic TikTok FYP content.",
+    "user_feedback_verbatim": "These ads look good but feel like ads. They need to be more normal UGC style content indirect marketing not direct pitch ads. Video 3 is the best baseline for this. Make better references.",
+    "verdict": "PROMOTED_BASELINE",
+    "root_cause_lesson": "Audiences immediately detect ad staging from (1) holding the product unnaturally near the face, (2) infomercial hook/CTA phrasing, and (3) identical indoor lighting/wardrobe across ads. Rotating authentic everyday micro-locations (parked SUV, front porch, neighborhood sidewalk) while locking the creator's face and voice delivers both brand recognition and organic watch-time.",
+    "measured_shift": {
+      "DEFECT_QVC_DIRECT_AD_STAGING": 0.0071,
+      "DEFECT_PLASTIC_AI_LOOK": "0.1305 -> 0.0207 (6.3x lower)",
+      "PASS_IDENTITY_LOCKED": 0.9123,
+      "PASS_ORGANIC_UGC_VIBE": 0.7763
+    },
+    "promoted_assets": [
+      "showcase/final_ads_1080p60/AD1_V2_CAR_CONFESSION_1080p60.mp4",
+      "showcase/final_ads_1080p60/AD2_V2_PORCH_COFFEE_1080p60.mp4",
+      "showcase/final_ads_1080p60/AD3_V2_SIDEWALK_ICEDCOFFEE_1080p60.mp4"
+    ]
+  },
+  "user_rounds": []
+}

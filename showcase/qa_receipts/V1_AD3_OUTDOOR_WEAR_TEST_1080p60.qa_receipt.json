@@ -1,0 +1,75 @@
+{
+  "output": "V1_AD3_OUTDOOR_WEAR_TEST_1080p60.mp4",
+  "bytes": 23325424,
+  "verdict": "ALLOW",
+  "fidelity_gate": {
+    "gate": "V_FIDELITY_UNIVERSAL",
+    "video": "showcase/final_ads_1080p60/V1_AD3_OUTDOOR_WEAR_TEST_1080p60.mp4",
+    "verdict": "ALLOW",
+    "vetoes": [],
+    "metrics": {
+      "meta": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 60.0,
+        "r_frame_rate": "60/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_range": "tv",
+        "duration_s": 19.817
+      },
+      "windows": [
+        {
+          "start_s": 0.6,
+          "strobe_p90": 0.0868,
+          "face_t2_p99_med": 10.12,
+          "face_boil_ratio_med": 0.562,
+          "dup_pct": 0.0
+        },
+        {
+          "start_s": 8.32,
+          "strobe_p90": 0.0653,
+          "face_t2_p99_med": 16.94,
+          "face_boil_ratio_med": 0.705,
+          "dup_pct": 0.0
+        },
+        {
+          "start_s": 18.62,
+          "strobe_p90": 0.0369,
+          "face_t2_p99_med": 10.15,
+          "face_boil_ratio_med": 0.586,
+          "dup_pct": 0.0
+        }
+      ],
+      "max_strobe_p90": 0.0868,
+      "max_face_t2_p99": 16.94,
+      "max_face_boil_ratio": 0.705,
+      "max_dup_pct": 0.0,
+      "face_256_lap_p05": 510.62,
+      "hf_ring_ratio": 0.4928,
+      "clip_lo_pct": 0.59
+    }
+  },
+  "audio_gate": {
+    "gate": "V_AUDIO_UNIVERSAL",
+    "video": "showcase/final_ads_1080p60/V1_AD3_OUTDOOR_WEAR_TEST_1080p60.mp4",
+    "verdict": "ALLOW",
+    "vetoes": [],
+    "metrics": {
+      "channels": 2,
+      "sample_rate": 48000,
+      "audio_duration_s": 19.861,
+      "video_duration_s": 19.817,
+      "av_drift_ms": 44.7,
+      "rms_db": -17.98,
+      "true_peak_db": -1.28,
+      "crest_db": 16.7,
+      "clip_pct": 0.0,
+      "active_speech_pct": 99.7,
+      "snr_est_db": 20.48,
+      "hiss_to_speech_db": -12.85
+    }
+  }
+}

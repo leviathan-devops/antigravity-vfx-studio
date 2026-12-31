@@ -1,36 +1,34 @@
-# Worked Showcase — Musabela Ortho Pro Plus™ (Indirect Organic TikTok UGC v2)
+# Worked Showcase — Musabela Ortho Pro Plus™ (5 Finished `1080p60` UGC Examples)
 
-This showcase demonstrates the complete **Antigravity VFX Studio** 5-stage pipeline end-to-end on a real e-commerce brief engineered for **authentic, indirect organic TikTok UGC** (zero QVC shoe-holding, zero `"stop scrolling"` / `"tap below"` direct-pitch infomercial copy):
+This showcase bundles **5 complete, verified `1080p60` production videos** (`~22 MB` each, `1080×1920`, `60/1` fps, `bt709/tv`, `-14 LUFS` stereo AAC) generated end-to-end by **Antigravity VFX Studio** for a single e-commerce brief:
 
 - **Product:** Musabela Ortho Pro Plus™ Orthopedic Shoes (Women, Triple-Black Knit Mesh)
 - **URL:** `https://musabela.com/products/ortho-pro-plus-our-most-advanced-orthopedic-shoes-women`
-- **Marketing Angle:** Reduces daily foot & heel pain for women 45+ (told through relatable lived-in moments)
+- **Marketing Angle:** Reduces daily foot & heel pain for women 45+
 - **Core Product Benefit:** *"The most comfortable shoes you'll ever wear"*
-- **Target Platform:** TikTok (`9:16` vertical `1080×1920`, `60/1` fps, `bt709/tv`, `-14 LUFS` stereo AAC, `<25 MB` delivery masters)
+
+![5-Ad Production Showcase Overview](keyframes/FULL_5_AD_SHOWCASE_BOARD.jpg)
 
 ---
 
-## Indirect UGC Creative Principle (Why This Converts Better Than Direct Pitch Ads)
+## Why Both V2 (Indirect Organic UGC) and V1 (Baseline) Are Included
 
-Instead of staging the same outfit in a bright kitchen holding a shoe up to the lens, all three variations are shot as **genuinely different everyday TikTok lifestyle moments** featuring the exact same 48-year-old creator (**Claire**) across **3 distinct real-world outfits and locations** — talking to her phone like a real friend before cutting naturally to full-body on-foot wear in the exact same scene:
-
-![Indirect Organic UGC v2 Storyboard](keyframes/V2_INDIRECT_UGC_STORYBOARD_BOARD.jpg)
-
-1. **Product Isolation (`product_refs/musabela_ortho_pro_plus_black_clean.jpg`):** Stripped website badges and text overlays onto a clean neutral background so every full-body Shot-B frame renders the exact breathable black knit mesh, crisp white forefoot/tongue `M` mark, black laces, and chunky matte-black cushioned sole with zero text artifacts.
-2. **Consistent 48-Year-Old Avatar (`avatar_canon/CLAIRE_CANON_MASTER_2K.jpg` & `4K`):** Locked once with natural overcast daylight skin texture, fine smile lines, warm chestnut hair with subtle silver strands, small gold hoops, and slim gold wristwatch.
-3. **6 Audited `2K` (`1530×2720`) Keyframes (`keyframes/`):**
-   - **Shot-A Hooks (3 distinct lived-in settings & outfits):** Parked SUV post-errands in cream cardigan (`v2_kf1a`), front porch morning coffee in oatmeal crewneck (`v2_kf2a`), and sunny suburban sidewalk iced-coffee walk in olive utility jacket (`v2_kf3a`).
-   - **Shot-B Natural On-Foot Reveals (`[Shot-A, Clean Product]` multi-ingredient lock):** Exact same car/parking lot (`v2_kf1b`), exact same weathered porch & red brick path (`v2_kf2b`), and exact same tree-lined concrete sidewalk mid-stride (`v2_kf3b`) wearing the triple-black Musabela Ortho Pro Plus sneakers naturally on both feet.
+1. **V2 Indirect Organic UGC (`AD1_V2`, `AD2_V2`, `AD3_V2`) — Recommended Default:** Three completely different lived-in everyday creator locations and outfits (parked SUV after errands, morning front porch with coffee, sunny neighborhood sidewalk with iced coffee), zero QVC product-holding, zero `"stop scrolling"` / `"tap below"` pitch copy, natural ambient sound, and effortless on-foot product reveals (`DEFECT_QVC_DIRECT_AD_STAGING = 0.0071`, `DEFECT_PLASTIC_AI_LOOK = 0.0207`).
+2. **V1 Baseline Reference Pair (`V1_AD2`, `V1_AD3`) — Creative Range & Origin:**
+   - **`V1_AD2_HARD_FLOOR_RELIEF_1080p60.mp4`** proves **100% same-room continuity** (`[Shot-A Keyframe, Clean Product]`) for a sharper direct-response problem-to-relief cut (seated rubbing an aching heel -> standing upright in the exact same hallway wearing the shoes).
+   - **`V1_AD3_OUTDOOR_WEAR_TEST_1080p60.mp4`** is the original candid outdoor walk-and-talk that felt noticeably more authentic than staged indoor ads and directly inspired the V2 indirect organic UGC upgrade.
 
 ---
 
-## The 3 Production Indirect UGC Variations (`final_ads_1080p60/`)
+## Complete Asset Inventory (`final_ads_1080p60/`)
 
-| File | Format & Setting | Indirect UGC Story Arc | Spoken Script (Conversational Peer Delivery) |
+| File | Track | Setting & Format | QA Verdict (`qa_receipts/`) |
 | :--- | :--- | :--- | :--- |
-| `AD1_V2_CAR_CONFESSION_1080p60.mp4` | Post-Errands Parked SUV Confession (`20s`, 2-shot parking-lot cut) | Relatable post-errands dashboard rant in parked SUV with quiet cabin acoustics -> cuts cleanly to stepping out beside the open car door holding groceries in the exact triple-black sneakers | **Shot A:** *"Okay, why did nobody warn me that after forty-five, just surviving a normal Saturday errand run makes your heels throb?"* **Shot B:** *"Honestly, switching to these little black Musabelas saved my feet. Zero heel ache all day—easily the most comfortable shoes I own."* |
-| `AD2_V2_PORCH_COFFEE_1080p60.mp4` | Front-Porch Morning Coffee Storytime (`20s`, 2-shot porch-to-path cut) | Casual morning coffee vent on weathered porch steps (with genuine natural coffee sip & distant birds) -> cuts cleanly to standing effortlessly on the red brick walkway wearing the shoes | **Shot A:** *"I used to kick my shoes off the second I got home because my arches were literally burning by three o'clock."* **Shot B:** *"My friend finally made me try these Musabela Ortho Pro Plus sneakers, and oh my gosh—most comfortable shoes I've ever worn."* |
-| `AD3_V2_SIDEWALK_ICEDCOFFEE_1080p60.mp4` | Neighborhood Iced-Coffee Walk-and-Talk (`20s`, 2-shot handheld street vlog) | Candid selfie walk down dappled sunlit sidewalk laughing off the "ugly orthopedic shoe" myth -> cuts cleanly to full-body mid-stride proof with real footsteps and soft organic creator sign-off | **Shot A:** *"Wait—I swore I'd never wear orthopedic shoes because I thought they all looked hideous, until my heels gave up last month."* **Shot B:** *"Six miles in these black Musabelas today and zero foot pain. Seriously the most comfortable shoes ever—I'll drop them in my bio."* |
+| `AD1_V2_CAR_CONFESSION_1080p60.mp4` | V2 Indirect UGC | Parked SUV errands -> open car door with groceries (`20s`) | `ALLOW / ALLOW` (`0` vetoes) |
+| `AD2_V2_PORCH_COFFEE_1080p60.mp4` | V2 Indirect UGC | Front porch coffee steps -> red brick walkway (`20s`) | `ALLOW / ALLOW` (`0` vetoes) |
+| `AD3_V2_SIDEWALK_ICEDCOFFEE_1080p60.mp4` | V2 Indirect UGC | Dappled sunlit sidewalk iced-coffee walk -> mid-stride (`20s`) | `ALLOW / ALLOW` (`0` vetoes) |
+| `V1_AD2_HARD_FLOOR_RELIEF_1080p60.mp4` | V1 Direct-Response | Oak entryway bench heel-pain -> standing same hallway (`20s`) | `ALLOW / ALLOW` (`0` vetoes) |
+| `V1_AD3_OUTDOOR_WEAR_TEST_1080p60.mp4` | V1 Outdoor Baseline | Original candid suburban sidewalk wear-test vlog (`20s`) | `ALLOW / ALLOW` (`0` vetoes) |
 
 ---
 
@@ -43,4 +41,4 @@ python3 scripts/polish_1080p60.py \
   --qa-dir showcase/qa_receipts
 ```
 
-See `qa_receipts/` for the verified `V_FIDELITY_UNIVERSAL` (`1080×1920`, `60/1` fps, `bt709/tv`, strobe/sharpness/ringing), `V_AUDIO_UNIVERSAL` (A/V sync, TruePeak, clipping, loudness, spectral cleanliness), and cross-ad multimodal audit (`CROSS_AD_V2_SYSTEM_ONE_RECEIPT.json`, `DEFECT_QVC_DIRECT_AD_STAGING=0.0071`, `DEFECT_PLASTIC_AI_LOOK=0.0207`, `PASS_IDENTITY_LOCKED=0.9123`) receipts for all three variations.
+Inspect `qa_receipts/` for every video's verified `V_FIDELITY_UNIVERSAL` and `V_AUDIO_UNIVERSAL` receipt plus `CROSS_AD_V2_SYSTEM_ONE_RECEIPT.json`.

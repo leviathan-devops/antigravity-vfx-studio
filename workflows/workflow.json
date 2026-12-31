@@ -1,0 +1,35 @@
+{
+  "name": "marketing-rsi-loop",
+  "version": "1.0.0",
+  "description": "User-in-the-loop Recursive Self-Improvement (RSI) Marketing Auto-Research round. Fans out 4 parallel specialist agents over marketing_seed/ and synthesizes a plain-English User Review Packet for human approval before the next iteration.",
+  "entry": "marketing_rsi_loop.py",
+  "args": {
+    "type": "object",
+    "properties": {
+      "round": {
+        "type": "integer",
+        "minimum": 1,
+        "default": 1,
+        "description": "1-based RSI iteration round number."
+      },
+      "seed_dir": {
+        "type": "string",
+        "default": "marketing_seed",
+        "description": "Relative or absolute path to the open marketing_seed directory."
+      },
+      "max_hypotheses": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5,
+        "default": 3,
+        "description": "Number of distinct indirect-UGC ad concepts to propose this round."
+      },
+      "model": {
+        "type": "string",
+        "default": "inherit",
+        "description": "Model tier for specialist research agents (inherit | flash | pro)."
+      }
+    },
+    "required": []
+  }
+}

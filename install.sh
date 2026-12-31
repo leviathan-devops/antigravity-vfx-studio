@@ -33,7 +33,7 @@ for arg in "$@"; do
 done
 
 echo "================================================================"
-echo "  Antigravity VFX Studio — One-Click Setup (v1.1.0)"
+echo "  Antigravity VFX Studio — One-Click Setup (v1.2.0)"
 echo "================================================================"
 echo "Repo root  : $REPO_DIR"
 echo "Plugin dir : $PLUGIN_DIR"
@@ -110,18 +110,23 @@ echo "[3/4] Installing Antigravity Plugin bundle -> $PLUGIN_DIR ..."
 mkdir -p "$PLUGIN_DIR/assets" "$PLUGIN_DIR/rules" "$PLUGIN_DIR/skills"
 cp "$REPO_DIR/plugin.json" "$PLUGIN_DIR/plugin.json"
 cp "$REPO_DIR/README.md" "$PLUGIN_DIR/README.md"
+cp "$REPO_DIR/AGENT_BOOT_ABSORPTION.md" "$PLUGIN_DIR/AGENT_BOOT_ABSORPTION.md"
 cp "$REPO_DIR/assets/logo.svg" "$PLUGIN_DIR/assets/logo.svg"
 cp "$REPO_DIR/rules/AGENTS.md" "$PLUGIN_DIR/rules/AGENTS.md"
-rm -rf "$PLUGIN_DIR/skills"
+rm -rf "$PLUGIN_DIR/skills" "$PLUGIN_DIR/workflows"
 cp -r "$REPO_DIR/skills" "$PLUGIN_DIR/skills"
+cp -r "$REPO_DIR/workflows" "$PLUGIN_DIR/workflows"
 
 SKILL_COUNT="$(find "$PLUGIN_DIR/skills" -name "SKILL.md" | wc -l | tr -d ' ')"
-echo "  ✓ Installed plugin.json, rules/AGENTS.md, assets/logo.svg, and $SKILL_COUNT skills"
+echo "  ✓ Installed plugin.json, AGENT_BOOT_ABSORPTION.md, rules/AGENTS.md, workflows/, assets/logo.svg, and $SKILL_COUNT skills"
 
 # 4. Live Self-Verification
 echo ""
 echo "[4/4] Running live self-verification..."
 "$PY_RUN" -c "import json; d=json.load(open('$PLUGIN_DIR/plugin.json')); assert d['name']=='antigravity-vfx-studio'; print('  ✓ plugin.json valid:', d['displayName'], 'v'+d['version'])"
+"$PY_RUN" -c "import json; w=json.load(open('$REPO_DIR/workflows/workflow.json')); l=json.load(open('$REPO_DIR/marketing_seed/EXPERIMENT_LEDGER.json')); assert w['name']=='marketing-rsi-loop' and 'user_rounds' in l; print('  ✓ Marketing RSI workflow & open seed valid')"
+SHOWCASE_COUNT="$(find "$REPO_DIR/showcase/final_ads_1080p60" -maxdepth 1 -name '*.mp4' 2>/dev/null | wc -l | tr -d ' ')"
+echo "  ✓ Showcase 1080p60 videos ready locally: $SHOWCASE_COUNT / 5"
 
 if [ "$PLUGIN_ONLY" -eq 0 ]; then
   "$AGVFX_BIN" --help >/dev/null
