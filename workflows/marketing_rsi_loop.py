@@ -1,10 +1,10 @@
 """Antigravity VFX Studio — Marketing Auto-Research & Recursive Self-Improvement (RSI) Workflow.
 
-Executed via Antigravity's native `run_workflow` tool:
+Executed via Antigravity's native `run_workflow` tool (uses top-level `await` — do NOT run via bare `python3`):
     run_workflow(
         ScriptPath="/abs/path/to/workflows/marketing_rsi_loop.py",
         Description="Marketing RSI Round N — parallel customer mining, indirect UGC hooks, conversion angles & skill upgrades",
-        Args={"round": 1, "seed_dir": "marketing_seed", "max_hypotheses": 3}
+        Args={"round": 1, "seed_dir": "/abs/path/to/marketing_seed", "max_hypotheses": 3}
     )
 
 Design Law:
@@ -24,7 +24,12 @@ worker_model = str(args.get("model", "inherit"))
 
 if not seed_dir.is_absolute():
     base = Path(WORKSPACES[0]) if WORKSPACES else Path.cwd()
-    seed_dir = base / seed_dir
+    candidate = base / seed_dir
+    if candidate.exists():
+        seed_dir = candidate
+    else:
+        repo_fallback = Path(__file__).resolve().parents[1] / seed_dir
+        seed_dir = repo_fallback if repo_fallback.exists() else candidate
 
 brand_file = seed_dir / "BRAND_AND_CUSTOMER_SEED.md"
 style_file = seed_dir / "MARKETING_STYLE_SEED.md"

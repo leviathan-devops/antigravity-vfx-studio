@@ -109,7 +109,8 @@ cd antigravity-vfx-studio
 | `install.sh` + `plugin.json` + `rules/AGENTS.md` | One-click installer and official Antigravity plugin bundle (`v1.2.0`) |
 | `skills/` | **10 Bundled Antigravity Skills:** `studio-socratic-onboarding`, `marketing-autoresearch-rsi`, `character-phenotype-studio`, `candid-broll-direction`, `broll-film-reels`, `broll-video-animation`, `vfx-post-studio`, `authenticated-flow-browser`, `fia-tensor-kernel`, `mpse-card-writing` |
 | `vfx_studio/` + `scripts/polish_1080p60.py` | Complete runnable GPU `1080p60` post-production engine, `agvfx` CLI (`9` subcommands), and fidelity/audio/FTA gates |
-| `cards/` + `docs/` | `12` MPSE Axiom Cards (`VFX-AX-01..12.{json,md}`), `MPSE_AND_FTA_KERNEL_SPEC.md`, `VFX_OPERATOR_COMMAND_MANUAL.md`, `HANDOVER_PLAYBOOK.md`, and the 3,100+ line `GPU_AND_VFX_POST_PRODUCTION_ENGINEERING_BIBLE.md` |
+| `HANDOVER_PLAYBOOK.md` | Step-by-step operator field guide from product URL to shipped `1080p60` videos |
+| `cards/` + `docs/` | `12` MPSE Axiom Cards (`VFX-AX-01..12.{json,md}`), `MPSE_AND_FTA_KERNEL_SPEC.md`, `VFX_OPERATOR_COMMAND_MANUAL.md`, and the 3,100+ line `GPU_AND_VFX_POST_PRODUCTION_ENGINEERING_BIBLE.md` |
 
 ### Local GPU Prerequisites (Only Needed for Local `1080p60` GPU Polishing)
 - Python `3.10+`, NVIDIA GPU (`>= 8 GB` VRAM recommended; tested on RTX 4080 `12 GB`) with CUDA PyTorch, and `ffmpeg` with `h264_nvenc`. *(All 5 showcase videos, onboarding, Socratic coaching, marketing auto-research, and Google Flow generation work on any machine!)*

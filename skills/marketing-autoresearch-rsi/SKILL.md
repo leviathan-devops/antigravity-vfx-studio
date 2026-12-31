@@ -56,7 +56,7 @@ Determine the next round number `N` (`len(ledger["user_rounds"]) + 1`) and launc
 run_workflow(
   ScriptPath="<ABS_REPO_PATH>/workflows/marketing_rsi_loop.py",
   Description="Marketing RSI Round N — parallel customer mining, indirect UGC hooks, conversion angles & skill upgrades",
-  Args={"round": N, "seed_dir": "marketing_seed", "max_hypotheses": 3}
+  Args={"round": N, "seed_dir": "<ABS_REPO_PATH>/marketing_seed", "max_hypotheses": 3}
 )
 ```
 *(Fallback if `run_workflow` is unavailable in the user's harness: execute the exact same 4 parallel research briefs sequentially or via subagents and write `marketing_seed/rounds/round_<N>_proposal.md`.)*

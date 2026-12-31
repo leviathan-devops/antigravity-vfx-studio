@@ -48,7 +48,7 @@ These 9 empirical discoveries separate **real-camera viral UGC** from obvious AI
 2. **Product Isolation FIRST (`Clean Product Crop`):**
    - Never feed raw e-commerce product pages with discount badges, text banners, or floating graphics into image generation — text leaks straight onto shoes, bottles, or backgrounds. Always crop/isolate the product onto a clean neutral background first.
 3. **One Master Avatar Canon, Infinite Real-Life Scenes:**
-   - Generate `2` daylight candidates first, pick the most authentic human face (real skin pores, fine expression lines, natural hair — NEVER airbrushed studio gloss), lock it as `AVATAR_CANON_MASTER_2K.jpg` (+ free local `4K` upscale via `agvfx upscale4k`), and reuse that single anchor across every outfit and setting.
+   - Generate `2` daylight candidates first, pick the most authentic human face (real skin pores, fine expression lines, natural hair — NEVER airbrushed studio gloss), lock it as `<NAME>_CANON_MASTER_2K.jpg` (e.g., `showcase/avatar_canon/CLAIRE_CANON_MASTER_2K.jpg` + free local `4K` upscale via `agvfx upscale4k`), and reuse that single anchor across every outfit and setting.
 4. **Two-Shot Continuity Trick (`[Shot-A Keyframe, Clean Product]`):**
    - Generate Shot A from `[Avatar Canon]` (or `[Avatar Canon, Clean Product]`).
    - Generate Shot B from **`[Shot-A Keyframe, Clean Product]`** — NEVER from the avatar canon alone! That forces walls, car paint, porch ferns, outfits, lighting, and hair to stay 100% continuous across the cut while placing the real product cleanly in frame.
@@ -70,7 +70,7 @@ These 9 empirical discoveries separate **real-camera viral UGC** from obvious AI
 9. **Continuous Recursive Self-Improvement (RSI):**
    - Every piece of user feedback is a goldmine. Turn repeated taste rulings into **concrete durable assets** inside the user's workspace:
      - New/updated entries in `marketing_seed/EXPERIMENT_LEDGER.json`
-     - Reusable prompt/scene templates in `marketing_seed/templates/`
+     - Reusable prompt/scene templates in `marketing_seed/templates/` (seeded with `car_confession_indirect_ugc.md` as a ready starter example)
      - Upgraded rules inside `~/.gemini/config/plugins/antigravity-vfx-studio/rules/AGENTS.md` or custom project skills!
 
 ---
